@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATELIER OISEAU // Haute Ébénisterie & Apparel</title>
+    <link rel="stylesheet" href="AtelierMonolithDesign.css">
+</head>
+<body>
+
+    <header class="studio-masthead">
+        <div class="studio-identity">ATELIER OISEAU</div>
+        <nav class="studio-navigation">
+            <button class="nav-arch-link active" data-collection="all">The Archive</button>
+            <button class="nav-arch-link" data-collection="rtw">Ready-To-Wear</button>
+            <button class="nav-arch-link" data-collection="objects">Objects & Furniture</button>
+        </nav>
+        <div class="nav-utility-zone">
+            <button class="auth-gate-trigger" id="authPortalTrigger">The Gate // Sign In</button>
+            <div class="bag-indicator-trigger" id="bagPanelTrigger">
+                <span class="bag-text">Bag</span>
+                <span class="bag-count-badge" id="bagGlobalCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="cinematic-hero-split">
+        <div class="hero-image-canvas"></div>
+        <div class="hero-text-manifesto">
+            <div class="manifesto-wrapper">
+                <span class="editorial-subtitle">COLLECTION IV / ARCHITECTURAL FORM</span>
+                <h1>GARMENTS DESIGNED AS STRUCTURAL HABITATS FOR THE BODY.</h1>
+                <p>An ongoing material study investigating the intersection of raw heavyweight textiles, brutalist geometry, and structural permanence.</p>
+                <button class="explore-anchor-btn" id="scrollDiscoverBtn">Explore The Form</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="studio-narrative-panel" id="discoverTarget">
+        <div class="narrative-col-left">
+            <h2>01 / PHILOSOPHY</h2>
+        </div>
+        <div class="narrative-col-right">
+            <p class="large-editorial-prose">We approach apparel through the lens of structural engineering and spatial architecture. Every seam is calibrated for kinetic load distribution; every material is selected for its textural aging profile over decades of utility.</p>
+        </div>
+    </section>
+
+    <main class="archive-showcase-viewport">
+        <div class="asymmetric-showcase-grid" id="editorialCatalogGrid">
+            </div>
+    </main>
+
+    <div class="curated-bag-overlay" id="bagFlyoutSidebar">
+        <div class="bag-sidebar-body">
+            <div class="bag-sidebar-header">
+                <h3>Selected Items (<span id="bagPanelItemCount">0</span>)</h3>
+                <button class="dismiss-sidebar-btn" id="bagCloseBtn">✕</button>
+            </div>
+            
+            <div class="bag-items-viewport" id="bagItemsListContainer">
+                </div>
+
+            <div class="bag-sidebar-footer">
+                <div class="summary-line-item">
+                    <span>Estimated Valuation</span>
+                    <span class="currency-bold" id="bagSubtotalDisplay">$0.00</span>
+                </div>
+                <p class="disclaimer-prose">Complimentary priority dispatch included. Final import duties assessed dynamically upon transmission.</p>
+                <button class="dispatch-transaction-btn" id="checkoutTriggerBtn">Proceed To Procurement</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="auth-portal-overlay" id="authPortalModal">
+        <div class="auth-card-terminal">
+            <button class="close-auth-btn" id="authCloseBtn">✕</button>
+            
+            <div class="auth-form-wrapper" id="loginFormState">
+                <span class="auth-subtitle">RETURNING ACCOUNT</span>
+                <h2>ENTER THE ARCHIVE</h2>
+                <form id="loginFormAction">
+                    <div class="auth-input-group">
+                        <label>Registry Email Address</label>
+                        <input type="email" required placeholder="name@domain.com">
+                    </div>
+                    <div class="auth-input-group">
+                        <label>Secure Passkey</label>
+                        <input type="password" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="auth-submit-btn">Verify Credentials</button>
+                </form>
+                <p class="auth-switch-prompt">New to the studio? <button id="switchToRegister">Create an Account Identity</button></p>
+            </div>
+
+            <div class="auth-form-wrapper hidden" id="registerFormState">
+                <span class="auth-subtitle">NEW PROFILE REGISTRY</span>
+                <h2>CREATE STUDIO IDENTITY</h2>
+                <form id="registerFormAction">
+                    <div class="auth-input-group">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="Jean Doe">
+                    </div>
+                    <div class="auth-input-group">
+                        <label>Registry Email Address</label>
+                        <input type="email" required placeholder="name@domain.com">
+                    </div>
+                    <div class="auth-input-group">
+                        <label>Establish Secure Passkey</label>
+                        <input type="password" required placeholder="Minimum 8 characters">
+                    </div>
+                    <button type="submit" class="auth-submit-btn">Register Identity</button>
+                </form>
+                <p class="auth-switch-prompt">Already registered? <button id="switchToLogin">Sign In to Archive</button></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="AtelierArchiveStateEngine.js"></script>
+</body>
+</html>
